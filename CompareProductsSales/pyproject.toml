@@ -1,0 +1,14 @@
+[project]
+name = "compareproductssales"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "apify-client>=2.5.0",
+    "django>=6.0.3",
+    "djangorestframework>=3.17.0",
+    "djangorestframework-stubs>=3.16.8",
+    "psycopg2-binary>=2.9.11",
+    "requests>=2.32.5",
+]
