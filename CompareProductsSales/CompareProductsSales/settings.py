@@ -41,6 +41,7 @@ INSTALLED_APPS = [
     "notification",
     "product",
     "rest_framework",
+    "corsheaders",
 ]
 
 MIDDLEWARE = [
@@ -51,6 +52,7 @@ MIDDLEWARE = [
     'django.contrib.auth.middleware.AuthenticationMiddleware',
     'django.contrib.messages.middleware.MessageMiddleware',
     'django.middleware.clickjacking.XFrameOptionsMiddleware',
+    'corsheaders.middleware.CorsMiddleware',
 ]
 
 ROOT_URLCONF = 'CompareProductsSales.urls'
@@ -129,3 +131,13 @@ AUTH_USER_MODEL = 'user.User'
 
 API_URL = os.getenv('API_URL')
 API_TOKEN = os.getenv('API_TOKEN')
+
+
+CORS_ALLOWED_ORIGINS = [
+    "http://localhost:5173",
+]
+CORS_ALLOW_ALL_ORIGINS = True
+
+CSRF_TRUSTED_ORIGINS = [
+    "http://localhost:5173",
+]

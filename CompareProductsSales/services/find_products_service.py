@@ -1,11 +1,7 @@
-from product.services.amazon_products import get_amazon_products
-from product.services.walmart_products import get_walmart_products
+from product.services.apify_e_commerce_scrapper import find_result_from_apify
 
 
-def find_products_service(request :str):
-    products = [
-        *get_walmart_products(request),
-        *get_amazon_products(request)
-                ]
+async def find_products_service(request :str):
+    products = await find_result_from_apify(request)
     return products
 
